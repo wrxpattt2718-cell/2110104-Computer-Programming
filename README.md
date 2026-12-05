@@ -35,8 +35,7 @@ Each folder contains one solution per file.
 ## What I Learned
 
 - Fundamental to programming in C++.
-- How I improved a solution from worse solution to a faster aprroach.
-- 
+
 ## Notes
 
 Problems are from the course grader. Solutions are shared for learning and portfolio purposes.
