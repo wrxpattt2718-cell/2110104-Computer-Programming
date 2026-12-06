@@ -43,4 +43,4 @@ Problems are from the course grader. Solutions are shared for learning and portf
 ## Author
 
 Wirapat Maleehom — Computer Engineering and Digital Technology (CEDT), Chulalongkorn University
-[LinkedIn link] www.linkedin.com/in/wirapat-maleehom
+www.linkedin.com/in/wirapat-maleehom
