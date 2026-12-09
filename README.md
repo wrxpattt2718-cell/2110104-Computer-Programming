@@ -29,7 +29,7 @@ The goal of this repository is to practice problem solving , starting from progr
 └── 08-recursion/
 ```
 
-Each folder contains one solution per file.
+
 
 
 ## What I Learned
